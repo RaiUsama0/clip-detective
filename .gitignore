@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.building
+rebuilt.sqlite3
+node_modules/
+.cache/
+.pytest_cache/
+*.db
+*.sqlite3*
+!demo.sqlite3
+!open-demo.sqlite3
+local-media/
