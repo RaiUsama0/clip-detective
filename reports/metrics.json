@@ -1,0 +1,32 @@
+{
+  "clips": 30,
+  "ground_truth_pairs": 5,
+  "any_order": {
+    "returned": 11,
+    "correct": 5,
+    "false": 6,
+    "missed": 0,
+    "precision": 0.455,
+    "recall": 1.0
+  },
+  "ordered_sql": {
+    "returned": 6,
+    "correct": 5,
+    "false": 1,
+    "missed": 0,
+    "precision": 0.833,
+    "recall": 1.0
+  },
+  "top5_correct": 5,
+  "rejection_counts": {
+    "reverse": 4,
+    "one_missing": 14,
+    "gap": 1,
+    "neither": 5,
+    "matched": 6
+  },
+  "false_matches": [
+    "clip-19.mp4"
+  ],
+  "misses": []
+}

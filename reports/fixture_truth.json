@@ -1,0 +1,242 @@
+[
+  {
+    "id": "clip-01",
+    "title": "Promenade 01",
+    "scenario": "similar_prop",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.148972217173166
+  },
+  {
+    "id": "clip-02",
+    "title": "Promenade 02",
+    "scenario": "slow_move",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-03",
+    "title": "Promenade 03",
+    "scenario": "similar_prop",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.2138711644552784
+  },
+  {
+    "id": "clip-04",
+    "title": "Promenade 04",
+    "scenario": "drop_no_reaction",
+    "match": false,
+    "drop_onset": 1.0864217936716445,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-05",
+    "title": "Promenade 05",
+    "scenario": "drop_then_react",
+    "match": true,
+    "drop_onset": 1.2047053298491646,
+    "reaction_onset": 2.3461494525212494
+  },
+  {
+    "id": "clip-06",
+    "title": "Promenade 06",
+    "scenario": "hold_then_react",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.1119557152334747
+  },
+  {
+    "id": "clip-07",
+    "title": "Promenade 07",
+    "scenario": "react_then_drop",
+    "match": false,
+    "drop_onset": 1.1952377578830955,
+    "reaction_onset": 0.23684127029102767
+  },
+  {
+    "id": "clip-08",
+    "title": "Promenade 08",
+    "scenario": "similar_prop",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.1977369878973314
+  },
+  {
+    "id": "clip-09",
+    "title": "Promenade 09",
+    "scenario": "drop_no_reaction",
+    "match": false,
+    "drop_onset": 1.0410952162267708,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-10",
+    "title": "Promenade 10",
+    "scenario": "react_then_drop",
+    "match": false,
+    "drop_onset": 1.1113045377725694,
+    "reaction_onset": 0.2899410762569406
+  },
+  {
+    "id": "clip-11",
+    "title": "Promenade 11",
+    "scenario": "drop_then_react",
+    "match": true,
+    "drop_onset": 1.184835074013801,
+    "reaction_onset": 2.0963689567374106
+  },
+  {
+    "id": "clip-12",
+    "title": "Promenade 12",
+    "scenario": "slow_move",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-13",
+    "title": "Promenade 13",
+    "scenario": "react_then_drop",
+    "match": false,
+    "drop_onset": 1.0643996082459852,
+    "reaction_onset": 0.2046990762221187
+  },
+  {
+    "id": "clip-14",
+    "title": "Promenade 14",
+    "scenario": "slow_move",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-15",
+    "title": "Promenade 15",
+    "scenario": "drop_then_react",
+    "match": true,
+    "drop_onset": 1.0608766412866333,
+    "reaction_onset": 2.075392968412107
+  },
+  {
+    "id": "clip-16",
+    "title": "Promenade 16",
+    "scenario": "drop_then_react",
+    "match": true,
+    "drop_onset": 1.1011181226336804,
+    "reaction_onset": 2.1242813072642126
+  },
+  {
+    "id": "clip-17",
+    "title": "Promenade 17",
+    "scenario": "hold_then_react",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.060783066805191
+  },
+  {
+    "id": "clip-18",
+    "title": "Promenade 18",
+    "scenario": "similar_prop",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.2649589096689517
+  },
+  {
+    "id": "clip-19",
+    "title": "Promenade 19",
+    "scenario": "drop_no_reaction",
+    "match": false,
+    "drop_onset": 1.1431925174156239,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-20",
+    "title": "Promenade 20",
+    "scenario": "slow_move",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-21",
+    "title": "Promenade 21",
+    "scenario": "slow_move",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-22",
+    "title": "Promenade 22",
+    "scenario": "hold_then_react",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.0804157080104835
+  },
+  {
+    "id": "clip-23",
+    "title": "Promenade 23",
+    "scenario": "react_then_drop",
+    "match": false,
+    "drop_onset": 1.0194733615516811,
+    "reaction_onset": 0.3384698466226503
+  },
+  {
+    "id": "clip-24",
+    "title": "Promenade 24",
+    "scenario": "drop_no_reaction",
+    "match": false,
+    "drop_onset": 1.227697314350595,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-25",
+    "title": "Promenade 25",
+    "scenario": "drop_then_react",
+    "match": true,
+    "drop_onset": 1.228157903819489,
+    "reaction_onset": 2.3720884983040125
+  },
+  {
+    "id": "clip-26",
+    "title": "Promenade 26",
+    "scenario": "hold_then_react",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.3216790914579892
+  },
+  {
+    "id": "clip-27",
+    "title": "Promenade 27",
+    "scenario": "hold_then_react",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.3004269038004206
+  },
+  {
+    "id": "clip-28",
+    "title": "Promenade 28",
+    "scenario": "similar_prop",
+    "match": false,
+    "drop_onset": null,
+    "reaction_onset": 2.204753612643674
+  },
+  {
+    "id": "clip-29",
+    "title": "Promenade 29",
+    "scenario": "drop_no_reaction",
+    "match": false,
+    "drop_onset": 1.1935126773093794,
+    "reaction_onset": null
+  },
+  {
+    "id": "clip-30",
+    "title": "Promenade 30",
+    "scenario": "react_then_drop",
+    "match": false,
+    "drop_onset": 1.0749899064251065,
+    "reaction_onset": 0.2814925151518841
+  }
+]
