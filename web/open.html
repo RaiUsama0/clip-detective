@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipDetective · Open video search</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/open.js" defer></script></head>
+<body><main>
+<header><span>CLIPDETECTIVE / OPEN SEARCH</span><span id="open-library">Checking local index…</span></header>
+<p><a class="switch" href="/">← Staged evidence demo</a></p>
+<section class="hero"><span class="eyebrow">YOUR VIDEOS · YOUR SEARCH TERMS</span><h1>Describe the moment.<br><em>Check the footage.</em></h1>
+<p>Search for visible objects or scenes without a fixed label list. Choose a second description to find moments in order, or search for a phrase in an indexed speech transcript.</p></section>
+<section id="setup" class="panel" hidden><h2>Build a local index first</h2>
+<p>Install the optional encoder once, then index a folder of your videos. The encoder weights are downloaded on first use; your media and searches stay local.</p>
+<pre>npm install
+python open_index.py --clips "C:\Videos" --db open.sqlite3
+python app.py</pre><p class="fine">Open the README for FFmpeg, Node.js, and speech setup. For a separate media folder, set CLIPDETECTIVE_OPEN_CLIPS before starting the app.</p></section>
+<section class="panel" id="search-panel" hidden>
+<div class="row"><label for="mode">Search mode</label><select id="mode"><option value="visual">Visual description</option><option value="speech">Spoken words (optional index)</option></select></div>
+<label for="query">Look for</label><div class="search"><input id="query" maxlength="180" placeholder="e.g. a person holding an umbrella"><button id="find" class="primary">Find evidence</button></div>
+<div id="sequence" class="row"><label for="second">Then, optionally</label><input id="second" maxlength="180" placeholder="e.g. a person walks away"><label for="gap">Within</label><select id="gap"><option value="3">3 seconds</option><option value="10" selected>10 seconds</option><option value="30">30 seconds</option><option value="120">2 minutes</option></select></div>
+<p id="status" role="status"></p>
+<p class="fine">Image similarity ranks candidates, not proof of an action. The search samples across each clip, so brief events can be missed.</p>
+</section>
+<section class="result-grid" id="open-results" hidden>
+<section class="panel" id="viewer" hidden><div class="bar"><h2 id="source-title"></h2><span class="pill">SOURCE EVIDENCE</span></div>
+<img id="frame" alt="Sampled frame from the original video" class="evidence-frame">
+<video id="video" controls playsinline hidden aria-label="Source video excerpt"></video>
+<p class="fine" id="time"></p><div class="row"><button id="play">Play source excerpt</button><button id="second-frame" hidden>Open second moment</button><button id="verify" disabled>Check with local vision AI</button></div>
+<p id="verification" role="status"></p></section>
+<section class="panel"><h2 id="result-title">Candidate moments</h2><div id="candidates"></div></section>
+</section>
+<footer>Previewed frames can come from 4K sources. An AI match still needs a human to check it. Visual matching, spoken-word search and optional multi-frame review are separate capabilities.</footer>
+</main></body></html>

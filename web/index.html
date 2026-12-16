@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipDetective · Follow the footage</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/ui.js" defer></script></head>
+<body><main>
+<header><span>CLIPDETECTIVE / EVIDENCE SEARCH</span><span id="library">Loading clip library…</span></header><p><a class="switch" href="/open">Open-vocabulary video search →</a></p>
+<section class="hero"><span class="eyebrow">VIDEO + AUDIO ML · SQL TIMELINE · APPLIED AI</span><h1>Don’t just find the clip.<br><em>Find what happened next.</em></h1>
+<p>Search a fictional boardwalk clip library for a prop drop and a reaction. Similar clips only qualify if the events happen in the order you asked for.</p></section>
+<section class="panel"><label for="query">What happened?</label><div class="search"><input id="query" maxlength="220" value="Find where I dropped the ice cream, then show the reaction."><button class="primary" id="search">Find evidence</button></div>
+<div class="row"><button data-query="Find the reaction before the drop.">Reverse the order</button><button data-query="Show a reaction within 0.1 seconds after the drop.">Try an impossible gap</button><label><input id="genai" type="checkbox" disabled> Use local GenAI planner</label></div>
+<p id="status" role="status"></p></section>
+<section id="search-results" hidden>
+<div class="result-grid">
+<section class="panel" id="viewer" hidden>
+<div class="bar"><h2 id="clip-title"></h2><span class="pill" id="viewer-mode">SOURCE FOOTAGE</span></div>
+<video id="player" controls playsinline preload="metadata" aria-label="Matched video"></video>
+<p class="fine">Jump directly to the evidence:</p><div id="moments" class="moments"></div>
+</section>
+<section class="panel">
+<h2 id="result-title">Results</h2><p id="reasoning"></p>
+<div id="matches"></div><p id="planner" class="fine"></p>
+</section></div>
+<section class="panel" id="rejected" hidden><h2>Why similar clips didn’t qualify</h2><p id="excluded" class="fine"></p><div id="decoys"></div></section>
+</section>
+<footer>All included footage and audio are synthetic. This proof of concept is trained for the staged prop and acoustic cue, not general video understanding.</footer>
+</main></body></html>
